@@ -235,7 +235,7 @@
                 <h1>Welcome!</h1>
                 
                 <div class="bio">
-                    I received my PhD in Statistics from Cornell Tech in 2026. My current research interests include post-training of language models, foundational models for matrix completion. I have also worked on statistical algorithms for Markov chains, matrix completion and compression. I was co-advised by <a href="https://raazdwivedi.github.io">Raaz Dwivedi</a> and <a href="https://sites.google.com/site/kkatostat/home/research?authuser=0">Kengo Kato</a>. I received MS in Biostatistics at University of Michigan, Ann Arbor and BBA Business Administration at Korea University.
+                    I received my PhD in Statistics from Cornell Tech in 2026. My current research interests include post-training of language models, foundational models for matrix completion. I have also worked on statistical algorithms for Markov chains, matrix completion and compression. I was co-advised by <a href="https://raazdwivedi.github.io">Raaz Dwivedi</a> and <a href="https://sites.google.com/site/kkatostat/home/research?authuser=0">Kengo Kato</a>.
                 </div>
             </section>
 
