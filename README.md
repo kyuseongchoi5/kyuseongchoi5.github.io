@@ -212,7 +212,7 @@
         <div class="profile-section">
             <img src="profile.png" alt="Kyuseong Choi" class="profile-image" />
             <div class="name">Kyuseong Choi</div>
-            <div class="title">Statistics PhD Candidate</div>
+            <div class="title">PhD in Statistics</div>
             <div class="location">📍 Cornell Tech</div>
             
             <div class="links">
@@ -235,7 +235,7 @@
                 <h1>Welcome!</h1>
                 
                 <div class="bio">
-                    Currently, I am a Statistics PhD candidate at Cornell Tech. My current research interests include post-training of language models, foundational models for matrix completion. I have also worked on statistical algorithms for Markov chains, matrix completion and compression. I am co-advised by <a href="https://raazdwivedi.github.io">Raaz Dwivedi</a> and <a href="https://sites.google.com/site/kkatostat/home/research?authuser=0">Kengo Kato</a>. I received MS in Biostatistics at University of Michigan, Ann Arbor and BBA Business Administration at Korea University.
+                    I received my PhD in Statistics from Cornell Tech in 2026. My current research interests include post-training of language models, foundational models for matrix completion. I have also worked on statistical algorithms for Markov chains, matrix completion and compression. I was co-advised by <a href="https://raazdwivedi.github.io">Raaz Dwivedi</a> and <a href="https://sites.google.com/site/kkatostat/home/research?authuser=0">Kengo Kato</a>. I received MS in Biostatistics at University of Michigan, Ann Arbor and BBA Business Administration at Korea University.
                 </div>
             </section>
 
@@ -243,25 +243,12 @@
                 <h2>Employment</h2>
                 <div class="working-item">
                     <div class="degree">Member of Technical Staff Intern, <em>Traversal</em>, Research (2026)</div>
-                    <div class="degree">Applied Scientist intern, <em>Amazon</em>, Pricing and Promotion Science (2025)</div>
+                    <div class="degree">Applied Scientist Intern, <em>Amazon</em>, Pricing &amp; Promotions Science (2025)</div>
                 </div>
             </div>
 
-            <div class="section">
+            <div class="section" id="research">
                 <h2>Selected Works</h2>
-                <div class="paper-item">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2610.06751">Unifying matrix completion across domains with a synthetically pretrained foundation model</a>
-                    </div>
-                    <div class="authors">Dwaipayan Saha, Jacob Feitelberg, <em>Kyuseong Choi</em>, Raaz Dwivedi, Anish Agarwal</div>
-                </div>
-                <div class="paper-item">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2607.28545">ORCA-Bench: Are code agents ready for Oncall?</a>
-                    </div>
-                    <div class="authors">Albert Gong, <em>Kyuseong Choi</em>, Abhineet Agarwal, Anish Agarwal, Raaz Dwivedi</div>
-                    <div class="venue">COLM 2026, CBW Workshop (Oral)</div>
-                </div>
                 <div class="paper-item">
                     <div class="paper-title">
                         <a href="https://arxiv.org/abs/2602.03876">GOPO: Policy Optimization using Ranked Rewards</a>
@@ -271,31 +258,49 @@
                 </div>
                 <div class="paper-item">
                     <div class="paper-title">
+                        <a href="https://arxiv.org/abs/2607.28545">ORCA-bench: How Ready Are Language Model Agents for Oncall?</a>
+                    </div>
+                    <div class="authors">Albert Gong, <em>Kyuseong Choi</em>, Abhineet Agarwal, Jason Schechner, Ryan Huang, Raj Agrawal, Anish Agarwal, Raaz Dwivedi</div>
+                    <div class="venue">ICLR 2027, COLM 2026 CBW Workshop (Oral)</div>
+                </div>
+                <div class="paper-item">
+                    <div class="paper-title">
+                        <a href="https://arxiv.org/abs/2610.06751">Unifying matrix completion across domains with a synthetically pretrained foundation model</a>
+                    </div>
+                    <div class="authors">Dwaipayan Saha, Jacob Feitelberg, <em>Kyuseong Choi</em>, Raaz Dwivedi, Anish Agarwal</div>
+                    <div class="venue">Submitted to Nature</div>
+                </div>
+                <div class="paper-item">
+                    <div class="paper-title">
+                        <a href="https://arxiv.org/abs/2410.13381">Learning counterfactual distributions via kernel nearest neighbors</a>
+                    </div>
+                    <div class="authors"><em>Kyuseong Choi</em>, Jacob Feitelberg, Caleb Chin, Anish Agarwal, Raaz Dwivedi</div>
+                    <div class="venue">RnR at Annals of Statistics</div>
+                </div>
+                <div class="paper-item">
+                    <div class="paper-title">
                         <a href="https://arxiv.org/abs/2510.17648v1">Wild regenerative block bootstrap for Harris recurrent Markov chains</a>
                     </div>
-                    <div class="authors"><em>Kyuseong Choi</em>, Gabriella Ciolek</div>
+                    <div class="authors"><em>Kyuseong Choi</em>, Gabriela Ciolek</div>
                     <div class="venue">Submitted to Electronic Journal of Statistics</div>
-                </div>
-                <div class="paper-item">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2510.02625">TabImpute: Accurate and Fast Zero-Shot Missing-Data Imputation with a Pre-Trained Transformer</a>
-                    </div>
-                    <div class="authors">Jacob Feitelberg, Dwaipayan Saha, <em>Kyuseong Choi</em>, Zaid Ahmad, Anish Agarwal, Raaz Dwivedi</div>
-                </div>
-                <div class="paper-item">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2410.13381">Learning counterfactual distribution via kernel nearest neighbors</a>
-                    </div>
-                    <div class="authors"><em>Kyuseong Choi</em>, Jacob Feitelberg, Anish Agarwal, Raaz Dwivedi</div>
-                    <div class="venue">RnR at Annals of Statistics</div>
                 </div>
             </div>
 
             <div class="section" id="publications">
                 <h2>Preprints and Publications</h2>
                 <div class="paper-item">
-                    <div class="paper-title">Gaussian approximation in Reproducing kernel Hilbert space, applications to kernel ridge regression</div>
-                    <div class="authors"><em>Kyuseong Choi</em>, Kengo Kato</div>
+                    <div class="paper-title">
+                        <a href="https://arxiv.org/abs/2510.02625">One Pipeline, Many Transformers: Pattern-Specific Imputation Specialists for Tabular Missing Data</a>
+                    </div>
+                    <div class="authors">Jacob Feitelberg, Dwaipayan Saha, <em>Kyuseong Choi</em>, Anish Agarwal, Raaz Dwivedi</div>
+                    <div class="venue">ACM SIGMETRICS 2026, Causal Inference Workshop (Spotlight)</div>
+                </div>
+                <div class="paper-item">
+                    <div class="paper-title">
+                        <a href="https://arxiv.org/abs/2506.04166">N<sup>2</sup>: A Unified Python Package and Test Bench for Nearest Neighbor-Based Matrix Completion</a>
+                    </div>
+                    <div class="authors">Caleb Chin, Aashish Khubchandani, Harshvardhan Maskara, <em>Kyuseong Choi</em>, Jacob Feitelberg, Albert Gong, Manit Paul, Tathagata Sadhukhan, Dwaipayan Saha, Anish Agarwal, Raaz Dwivedi</div>
+                    <div class="venue">ICML 2025, CODEML Workshop</div>
                 </div>
                 <div class="paper-item">
                     <div class="paper-title">
@@ -303,13 +308,6 @@
                     </div>
                     <div class="authors">Jacob Feitelberg, <em>Kyuseong Choi</em>, Anish Agarwal, Raaz Dwivedi</div>
                     <div class="venue">Submitted to Operations Research</div>
-                </div>
-                <div class="paper-item">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2506.04166">N2: A Unified Python Package and Test Bench for Nearest Neighbor-Based Matrix Completion</a>
-                    </div>
-                    <div class="authors">Caleb Chin, Aashish Khubchandani, Harshvardhan Maskara, <em>Kyuseong Choi</em>, Jacob Feitelberg, Albert Gong, Manit Paul, Tathagata Sadhukhan, Anish Agarwal, Raaz Dwivedi</div>
-                    <div class="venue">ICML 2025, CODEML Workshop</div>
                 </div>
                 <div class="paper-item">
                     <div class="paper-title">
@@ -331,6 +329,14 @@
                     </div>
                     <div class="authors">Jeremy M.G. Taylor, <em>Kyuseong Choi</em>, Peisong Han</div>
                     <div class="venue">Biometrika, Volume 110, Issue 1, March 2023, Pages 119-134</div>
+                </div>
+            </div>
+
+            <div class="section" id="in-progress">
+                <h2>Work in Progress</h2>
+                <div class="paper-item">
+                    <div class="paper-title">Gaussian approximation in Reproducing Kernel Hilbert spaces, applications to Kernel Ridge Regression</div>
+                    <div class="authors"><em>Kyuseong Choi</em>, Kengo Kato</div>
                 </div>
             </div>
         </div>
